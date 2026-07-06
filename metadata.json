@@ -1,0 +1,8 @@
+{
+  "uuid": "gnome-maccy@suhjae.dev",
+  "name": "Gnome Maccy",
+  "description": "Maccy-style clipboard manager for GNOME: at-cursor searchable popup, image previews, and automatic paste.",
+  "shell-version": ["46"],
+  "settings-schema": "org.gnome.shell.extensions.gnome-maccy",
+  "url": "https://github.com/SuhJae/gnome-maccy"
+}

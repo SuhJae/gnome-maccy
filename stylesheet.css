@@ -1,0 +1,94 @@
+.maccy-popup {
+    background-color: rgba(36, 36, 36, 0.98);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    padding: 8px;
+    box-shadow: 0 8px 24px 0 rgba(0, 0, 0, 0.45);
+}
+
+.maccy-search {
+    margin-bottom: 6px;
+}
+
+.maccy-scroll {
+    max-height: 420px;
+}
+
+.maccy-row {
+    border-radius: 8px;
+    padding: 6px 8px;
+    color: #e6e6e6;
+}
+
+.maccy-row:hover,
+.maccy-row:selected {
+    background-color: rgba(120, 160, 255, 0.35);
+}
+
+.maccy-row-box {
+    spacing: 8px;
+}
+
+.maccy-thumb {
+    margin-right: 8px;
+}
+
+.maccy-empty {
+    padding: 16px 8px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.maccy-footer {
+    spacing: 6px;
+    margin-top: 6px;
+    padding-top: 6px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.maccy-footer-btn {
+    border-radius: 6px;
+    padding: 4px 8px;
+    color: #d0d0d0;
+}
+
+.maccy-footer-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Hover preview */
+.maccy-preview {
+    background-color: rgba(28, 28, 28, 0.98);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    padding: 10px;
+    spacing: 4px;
+    box-shadow: 0 8px 24px 0 rgba(0, 0, 0, 0.5);
+    color: #e0e0e0;
+}
+
+.maccy-preview-scroll {
+    max-height: 260px;
+}
+
+.maccy-preview-text {
+    font-family: monospace;
+}
+
+.maccy-preview-image {
+    border-radius: 5px;
+}
+
+.maccy-preview-divider {
+    background-color: rgba(255, 255, 255, 0.15);
+    margin: 6px 0;
+}
+
+.maccy-preview-meta {
+    spacing: 4px;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.maccy-preview-key {
+    color: rgba(255, 255, 255, 0.5);
+}

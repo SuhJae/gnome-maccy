@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.gnome-maccy"
+          path="/org/gnome/shell/extensions/gnome-maccy/">
+
+    <!-- General -->
+    <key name="toggle-menu" type="as">
+      <default><![CDATA[['<Super><Shift>v']]]></default>
+      <summary>Open clipboard history</summary>
+    </key>
+    <key name="paste-on-select" type="b">
+      <default>true</default>
+      <summary>Paste automatically after selecting an item</summary>
+    </key>
+    <key name="search-mode" type="s">
+      <default>'exact'</default>
+      <summary>Search mode: exact or fuzzy</summary>
+    </key>
+
+    <!-- Appearance -->
+    <key name="popup-position" type="s">
+      <default>'cursor'</default>
+      <summary>cursor | window | center | status-item | last-position</summary>
+    </key>
+    <key name="image-max-height" type="i">
+      <default>40</default>
+      <summary>Max height of image thumbnails in the list</summary>
+    </key>
+    <key name="preview-delay" type="i">
+      <default>1000</default>
+      <summary>Hover delay before showing the preview (ms)</summary>
+    </key>
+    <key name="highlight-match" type="s">
+      <default>'bold'</default>
+      <summary>How to highlight search matches: bold | background | none</summary>
+    </key>
+    <key name="show-in-status-bar" type="b">
+      <default>true</default>
+      <summary>Show the panel (menu bar) icon</summary>
+    </key>
+    <key name="show-application-icons" type="b">
+      <default>true</default>
+      <summary>Show the source application icon next to items</summary>
+    </key>
+    <key name="number-of-items" type="i">
+      <default>0</default>
+      <summary>Max items shown in the list (0 = all)</summary>
+    </key>
+    <key name="show-search" type="b">
+      <default>true</default>
+      <summary>Show the search field</summary>
+    </key>
+    <key name="show-footer" type="b">
+      <default>true</default>
+      <summary>Show the footer (Clear / Preferences)</summary>
+    </key>
+    <key name="last-x" type="d">
+      <default>-1</default>
+      <summary>Last popup x (for last-position)</summary>
+    </key>
+    <key name="last-y" type="d">
+      <default>-1</default>
+      <summary>Last popup y (for last-position)</summary>
+    </key>
+
+    <!-- Storage -->
+    <key name="save-text" type="b">
+      <default>true</default>
+      <summary>Record copied text</summary>
+    </key>
+    <key name="save-images" type="b">
+      <default>true</default>
+      <summary>Record copied images</summary>
+    </key>
+    <key name="save-files" type="b">
+      <default>false</default>
+      <summary>Record copied file paths</summary>
+    </key>
+    <key name="history-size" type="i">
+      <default>200</default>
+      <summary>Maximum number of items to keep</summary>
+    </key>
+    <key name="sort-by" type="s">
+      <default>'last-copied'</default>
+      <summary>last-copied | first-copied | number-of-copies</summary>
+    </key>
+
+    <!-- Advanced -->
+    <key name="terminal-classes" type="as">
+      <default>['gnome-terminal-server','org.gnome.console','kgx','org.gnome.ptyxis','ptyxis','konsole','xterm','kitty','io.github.kovidgoyal.kitty','alacritty','org.alacritty','tilix','com.gexperts.tilix','foot','footclient','org.wezfurlong.wezterm','wezterm','terminator','st','st-256color','urxvt','rxvt-unicode','xfce4-terminal','blackbox','com.raggesilver.blackbox','io.elementary.terminal','dev.warp.warp','warp','com.mitchellh.ghostty','ghostty','hyper']</default>
+      <summary>WM classes pasted with Ctrl+Shift+V instead of Ctrl+V</summary>
+    </key>
+    <key name="paused" type="b">
+      <default>false</default>
+      <summary>Turn off clipboard recording</summary>
+    </key>
+    <key name="clear-on-disable" type="b">
+      <default>false</default>
+      <summary>Clear history when the extension is disabled</summary>
+    </key>
+    <key name="clear-system-clipboard" type="b">
+      <default>false</default>
+      <summary>Also clear the system clipboard when clearing history</summary>
+    </key>
+  </schema>
+</schemalist>
